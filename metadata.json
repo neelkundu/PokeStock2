@@ -1,0 +1,13 @@
+
+{
+  "name": "PokeStock DFW Tracker",
+  "short_name": "PokeStock",
+  "display": "standalone",
+  "start_url": "/",
+  "theme_color": "#ef4444",
+  "background_color": "#f8fafc",
+  "description": "A real-time tracking application for Pokémon card stock and new releases specifically for the Dallas-Fort Worth area.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
